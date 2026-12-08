@@ -1,0 +1,25 @@
+# Build
+.gradle/
+build/
+/app/build/
+.kotlin/
+*.apk
+*.aab
+
+# Local machine / IDE
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Secrets (API keys come later — never commit them)
+secrets.properties
+*.keystore
+*.jks
+
+# Session recordings are personal camera footage — never commit
+recordings/
+

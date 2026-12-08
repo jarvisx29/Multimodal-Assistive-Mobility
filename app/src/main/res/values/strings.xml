@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VisionAid</string>
+
+    <!-- Common -->
+    <string name="action_continue">Continue</string>
+    <string name="action_repeat">Repeat</string>
+    <string name="action_skip_for_now">Skip for now</string>
+    <string name="action_back">Back to main screen</string>
+    <string name="action_open_system_settings">Open system settings</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_step">Step %1$d of %2$d</string>
+    <string name="onboarding_welcome_title">Welcome to VisionAid</string>
+    <string name="onboarding_welcome_body">VisionAid uses your phone\'s camera to warn you about obstacles in your path, and lets you ask questions by voice. This introduction has five short steps. The large button at the bottom of the screen continues.</string>
+    <string name="onboarding_safety_title">Important safety note</string>
+    <string name="onboarding_safety_body">VisionAid is an extra aid only. It does not replace your white cane, your guide dog, or mobility training. It can miss obstacles, especially glass, thin poles, overhanging objects and steps going down, and it works less well in low light. Always keep using your usual mobility aids.</string>
+    <string name="onboarding_camera_title">Camera access</string>
+    <string name="onboarding_camera_body">VisionAid needs the camera to look for obstacles. The camera only turns on when you start assistance, and the app always tells you when it is on. The video is processed on this phone. It is not saved and not uploaded.</string>
+    <string name="onboarding_camera_button">Allow camera</string>
+    <string name="onboarding_mic_title">Microphone access</string>
+    <string name="onboarding_mic_body">To give voice commands, VisionAid needs the microphone. It only listens after you press the Ask button, and you will hear a short beep when it starts listening.</string>
+    <string name="onboarding_mic_button">Allow microphone</string>
+    <string name="onboarding_done_title">You are ready</string>
+    <string name="onboarding_done_body">On the main screen, the large button at the top starts or stops assistance. The Ask button below it lets you speak a command. You can replay this introduction at any time from Settings.</string>
+    <string name="onboarding_finish">Finish</string>
+    <string name="permission_granted">Access allowed.</string>
+    <string name="permission_denied">Access was not allowed. You can allow it later from Settings.</string>
+
+    <!-- Home -->
+    <string name="home_status_on">Camera on. Assistance active.</string>
+    <string name="home_status_off">Camera off.</string>
+    <string name="home_camera_off_placeholder">The camera is off. Nothing is being recorded.</string>
+    <string name="home_start">Start assistance</string>
+    <string name="home_stop">Stop assistance</string>
+    <string name="home_ask">Ask</string>
+    <string name="home_listening">Listening…</string>
+    <string name="home_settings">Settings</string>
+    <string name="home_help">Help</string>
+    <string name="home_last_heard">You said: %1$s</string>
+    <string name="debug_fps">Camera frames: %1$.1f per second</string>
+
+    <!-- Spoken announcements -->
+    <string name="announce_ready">VisionAid ready. Camera off.</string>
+    <string name="announce_assistance_on">Assistance started. Camera on.</string>
+    <string name="announce_assistance_off">Assistance stopped. Camera off.</string>
+    <string name="announce_assistance_paused">Assistance paused because the app left the screen. Camera off.</string>
+    <string name="announce_camera_permission_needed">Camera access is needed to start assistance.</string>
+    <string name="announce_camera_permission_denied">Camera access was not allowed, so assistance cannot start. Use the Open system settings button to allow it.</string>
+    <string name="announce_mic_permission_denied">Microphone access was not allowed, so voice commands are off. Use the Open system settings button to allow it.</string>
+    <string name="announce_camera_error">The camera could not start. Assistance stopped.</string>
+    <string name="announce_voice_unavailable">Voice recognition is not available on this phone.</string>
+    <string name="announce_voice_no_match">Sorry, I did not catch that. Press Ask and try again.</string>
+    <string name="announce_voice_network">Voice recognition needs an internet connection on this phone right now.</string>
+    <string name="announce_voice_error">Voice recognition did not work. Press Ask and try again.</string>
+    <string name="announce_unknown_command">I heard: %1$s. I can start assistance, stop assistance, open settings, repeat, or give help. Questions about your surroundings will come in a later version.</string>
+    <string name="announce_help">VisionAid help. The large top button starts or stops assistance. Press Ask and say start, stop, settings, repeat, or help. Press Repeat to hear the last message again.</string>
+    <string name="announce_nothing_to_repeat">There is nothing to repeat yet.</string>
+    <string name="announce_tts_unavailable">Speech output is not available. Please install or enable a text-to-speech engine in the phone settings.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_speech_rate">Speech speed</string>
+    <string name="settings_rate_slow">Slow</string>
+    <string name="settings_rate_normal">Normal</string>
+    <string name="settings_rate_fast">Fast</string>
+    <string name="settings_rate_sample">This is the new speech speed.</string>
+    <string name="settings_audio_alerts">Spoken obstacle alerts</string>
+    <string name="settings_haptic_alerts">Vibration obstacle alerts</string>
+    <string name="settings_verbosity">Detail level</string>
+    <string name="settings_verbosity_brief">Brief</string>
+    <string name="settings_verbosity_detailed">Detailed</string>
+    <string name="settings_debug_overlay">Show developer information</string>
+    <string name="settings_replay_intro">Replay introduction</string>
+</resources>
